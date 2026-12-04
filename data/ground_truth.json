@@ -1,0 +1,67 @@
+{
+  "hidden_link": {
+    "company_a": 48,
+    "company_b": 49,
+    "holding_company": 47,
+    "hidden_owner_person": 81,
+    "shared_director_person": 82,
+    "effective_stake_a": 0.595,
+    "effective_stake_b": 0.5525
+  },
+  "ownership_cycle": {
+    "companies": [
+      50,
+      51,
+      52
+    ]
+  },
+  "duplicate_payments": {
+    "payment_ids": [
+      165,
+      167,
+      169,
+      171,
+      173,
+      175
+    ]
+  },
+  "amount_mismatches": {
+    "payment_ids": [
+      176,
+      177,
+      178,
+      179,
+      180,
+      181
+    ]
+  },
+  "settlement_delays": {
+    "payment_ids": [
+      182,
+      183,
+      184,
+      185,
+      186,
+      187
+    ]
+  },
+  "management_churn": {
+    "company_id": 53,
+    "person_ids": [
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "changes_in_window": 5,
+    "window_days": 60
+  },
+  "duplicate_persons": [
+    {
+      "canonical_id": 1,
+      "variant_id": 97,
+      "national_id": "0065337219"
+    }
+  ]
+}

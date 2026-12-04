@@ -1,0 +1,54 @@
+company_id,name,registration_no,industry,address_id,founded_year,declared_capital
+1,Negin Trading 1,REG-410037,Textiles,2,2008,100000000
+2,Radin Packaging 2,REG-410074,Pharma Distribution,6,2008,10000000
+3,Negin Construction 3,REG-410111,Logistics,7,2010,50000000
+4,Arman Construction 4,REG-410148,Trading,8,2022,100000000
+5,Arman IT Services 5,REG-410185,Chemicals,3,2019,100000000
+6,Radin Logistics 6,REG-410222,Pharma Distribution,2,2010,10000000
+7,Arman IT Services 7,REG-410259,Construction,9,2019,10000000
+8,Mehr Logistics 8,REG-410296,Textiles,10,2013,50000000
+9,Omid Pharma Distribution 9,REG-410333,Construction,11,2009,10000000
+10,Novin Construction 10,REG-410370,Chemicals,12,2018,10000000
+11,Vira IT Services 11,REG-410407,Pharma Distribution,13,2012,10000000
+12,Mehr Chemicals 12,REG-410444,Construction,14,2015,10000000
+13,Vira Logistics 13,REG-410481,Foods,15,2021,100000000
+14,Sadra IT Services 14,REG-410518,Pharma Distribution,16,2008,5000000
+15,Mehr Construction 15,REG-410555,Foods,4,2022,5000000
+16,Mehr Packaging 16,REG-410592,Pharma Distribution,17,2014,10000000
+17,Rayan Foods 17,REG-410629,Chemicals,18,2018,50000000
+18,Paya Logistics 18,REG-410666,Trading,19,2015,100000000
+19,Sadra Logistics 19,REG-410703,Foods,20,2012,50000000
+20,Kian Pharma Distribution 20,REG-410740,Textiles,21,2014,20000000
+21,Omid Construction 21,REG-410777,Logistics,22,2015,10000000
+22,Sadra Construction 22,REG-410814,Textiles,5,2015,5000000
+23,Sadra Trading 23,REG-410851,Construction,1,2010,100000000
+24,Pars Pharma Distribution 24,REG-410888,Foods,23,2023,10000000
+25,Vira IT Services 25,REG-410925,IT Services,1,2019,50000000
+26,Negin Auto Parts 26,REG-410962,Logistics,24,2009,50000000
+27,Diba Logistics 27,REG-410999,Packaging,2,2022,10000000
+28,Negin Foods 28,REG-411036,Auto Parts,25,2011,5000000
+29,Paya Logistics 29,REG-411073,IT Services,26,2023,50000000
+30,Radin IT Services 30,REG-411110,Trading,27,2020,20000000
+31,Tara Pharma Distribution 31,REG-411147,Auto Parts,28,2012,10000000
+32,Saman Textiles 32,REG-411184,Trading,29,2018,5000000
+33,Novin Chemicals 33,REG-411221,Trading,30,2010,10000000
+34,Sadra Chemicals 34,REG-411258,IT Services,2,2011,100000000
+35,Pars Chemicals 35,REG-411295,IT Services,31,2018,20000000
+36,Radin Construction 36,REG-411332,Foods,4,2017,50000000
+37,Diba Logistics 37,REG-411369,Chemicals,5,2011,5000000
+38,Radin Packaging 38,REG-411406,Textiles,32,2019,20000000
+39,Kian Auto Parts 39,REG-411443,Packaging,33,2008,100000000
+40,Saman Logistics 40,REG-411480,Logistics,34,2011,100000000
+41,Tosee Pharma Distribution 41,REG-411517,Textiles,35,2016,100000000
+42,Vira Pharma Distribution 42,REG-411554,IT Services,36,2016,5000000
+43,Paya Construction 43,REG-411591,Auto Parts,37,2021,100000000
+44,Paya Logistics 44,REG-411628,Packaging,2,2009,20000000
+45,Tosee IT Services 45,REG-411665,Construction,3,2009,20000000
+46,Radin Textiles 46,REG-411702,IT Services,38,2012,10000000
+47,Sadra Holding Group,REG-411739,Construction,39,2012,20000000
+48,Arman Trading 101,REG-411776,Logistics,40,2019,50000000
+49,Kian Logistics 102,REG-411813,Textiles,41,2014,100000000
+50,Rayan Packaging 201,REG-411850,Trading,42,2015,10000000
+51,Diba Chemicals 202,REG-411887,IT Services,43,2018,50000000
+52,Negin Foods 203,REG-411924,Foods,44,2008,100000000
+53,Vira IT Services 301,REG-411961,IT Services,45,2023,5000000
